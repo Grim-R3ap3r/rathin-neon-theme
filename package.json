@@ -1,0 +1,40 @@
+{
+  "name": "rathin-neon-theme",
+  "displayName": "Rathin Neon Theme",
+  "description": "A high-contrast neon theme inspired by classic terminal aesthetics.",
+  "version": "1.0.0",
+  "publisher": "rathinr",
+  "keywords": [
+    "theme",
+    "neon",
+    "dark",
+    "high-contrast"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Rathin Neon Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Rathin Neon Theme-color-theme.json"
+      }
+    ]
+  },
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rathinr/vscode-rathin-neon-theme"
+  },
+  "author": {
+    "name": "Rathin R"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@vscode/vsce": "^3.6.2"
+  }
+}
